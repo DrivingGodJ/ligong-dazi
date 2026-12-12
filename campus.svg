@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 410" fill="none">
+ <defs>
+  <linearGradient id="ground" x2="0" y2="1"><stop stop-color="#cdc6ff"/><stop offset="1" stop-color="#b4a4ef"/></linearGradient>
+  <linearGradient id="b" x2="0" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#e7defd"/></linearGradient>
+  <linearGradient id="grass" x2=".05" y2="1"><stop stop-color="#b8ddc3"/><stop offset="1" stop-color="#80c2b1"/></linearGradient>
+  <pattern id="win" width="18" height="25" patternUnits="userSpaceOnUse"><rect x="3" width="9" height="16" rx="2" fill="#b5a6eb"/></pattern>
+  <g id="tree"><ellipse cy="-35" rx="19" ry="39" fill="#ae9ae7"/><path d="M0-54V10M10-37 0-28M-11-24 0-16" stroke="#9380d5" stroke-width="3" stroke-linecap="round"/></g>
+  <g id="cloud" fill="white"><path d="M1 30C-3 19 9 12 24 15 31-3 60-6 68 17 84 11 97 19 96 30Z"/></g>
+  <g id="flower"><g fill="#fff"><ellipse ry="13" rx="5"/><ellipse ry="13" rx="5" transform="rotate(60)"/><ellipse ry="13" rx="5" transform="rotate(120)"/></g><circle r="5" fill="#ffcb54"/></g>
+  <path id="star" d="M0-17Q3-2 14 0Q2 3 0 17Q-3 2-14 0Q-3-3 0-17" fill="currentColor"/>
+ </defs>
+ <circle cx="404" cy="239" r="190" fill="white" opacity=".20"/>
+ <circle cx="404" cy="239" r="215" stroke="white" stroke-width="2" stroke-dasharray="6 10" opacity=".55"/>
+ <g opacity=".75"><use href="#cloud" transform="translate(486 63) scale(1.5)"/><use href="#cloud" transform="translate(85 195) scale(.81)"/><use href="#cloud" transform="translate(267 67) scale(.7)"/></g>
+ <path fill="#c0b8f8" opacity=".6" d="M0 380Q90 281 160 287T310 264T470 247T640 180V420H0Z"/>
+ <g opacity=".95" transform="translate(326 160)">
+  <path fill="url(#b)" d="M0 124H91V102H159V67H163V38L189 20L215 38V67H220V102H287V124H320V189H0Z"/>
+  <path fill="#a59bdf" d="M-5 120H94V128H-5ZM86 98H290V106H86ZM154 62H225V71H154ZM154 41L189 15L224 41Z"/>
+  <path fill="url(#win)" d="M8 135H85V185H8ZM92 109H285V182H92Z"/>
+  <path fill="url(#b)" d="M142 89H235V187H142Z"/>
+  <path fill="#9287d7" d="M132 104L189 76L245 104V111H132Z"/>
+  <path fill="#e8e3ff" d="M152 102L189 84L225 102Z"/>
+  <path d="M155 119H223V189H155Z" fill="#a295de"/>
+  <path d="M155 116V186M172 116V186M189 116V186M206 116V186M223 116V186" stroke="white" stroke-width="8"/>
+  <circle cx="189" cy="51" r="8" fill="#b8abe9"/><path d="M189 45V51L194 53" stroke="white" stroke-width="2"/>
+  <path d="M189 17V-9" stroke="#9d8ad9" stroke-width="2.5"/><path d="M190-10Q201-14 216-5Q210 3 190 3Z" fill="#ff8e9f"/>
+ </g>
+ <use href="#tree" x="393" y="344"/><use href="#tree" transform="translate(423 345) scale(.8)"/><use href="#tree" transform="translate(590 345) scale(1.3)"/>
+ <path d="M0 393Q86 344 198 353T430 333Q541 312 650 326V420H0" fill="url(#ground)"/>
+ <path d="M495 330Q385 351 433 366T423 415H283Q420 384 393 368T495 330Z" fill="#fff3dc"/>
+ <path d="M475 411Q452 382 492 381Q493 353 527 364Q548 331 568 349Q592 294 628 311V420H465" fill="url(#grass)"/>
+ <path d="M485 412Q489 383 535 390Q539 367 577 386Q588 356 625 361V420H463" fill="#799fca" opacity=".5"/>
+ <g stroke="#69ae98" stroke-width="3" stroke-linecap="round"><path d="M561 388L565 350M510 400L507 376M602 365L610 334"/></g>
+ <use href="#flower" transform="translate(507 376) rotate(20) scale(.85)"/><use href="#flower" transform="translate(564 350) rotate(14) scale(1.36)"/><use href="#flower" transform="translate(611 337) rotate(-10)"/><use href="#flower" transform="translate(587 390) rotate(-22) scale(.8)"/>
+ <path d="M-10 214C63 120 127 161 129 108S30 119 112 138Q148 144 199 84" stroke="#ab8cf2" stroke-width="2.5" stroke-dasharray="6 8" stroke-linecap="round"/>
+ <g transform="translate(156 56) rotate(-7)"><path d="M0 2L85-9L48 52L35 26Z" fill="white"/><path d="M35 26L85-9L29 20L25 43Z" fill="#9e7ee6"/><path d="M25 43L35 26L41 38Z" fill="#8064cb"/></g>
+ <use href="#star" color="#ffc947" x="255" y="157"/><use href="#star" color="white" x="460" y="55"/><use href="#star" color="#ffbe41" transform="translate(207 276) scale(1.1)"/><use href="#star" color="#fff" transform="translate(541 154) scale(.65)"/>
+ <circle cx="249" cy="285" r="5" fill="#fff"/><circle cx="325" cy="44" r="5" fill="#b398ed"/><circle cx="565" cy="49" r="7" fill="#fff" opacity=".75"/>
+</svg>
