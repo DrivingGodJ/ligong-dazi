@@ -1,5 +1,12 @@
 // Inline artwork keeps the same look in the hosted and offline demos.
 const paths = {
+  bell:'<path d="M18 9a6 6 0 0 0-12 0c0 5-2 6-3 8h18c-1-2-3-3-3-8M10 21h4"/>',
+  heart:'<path d="M12 21C-5 10 5-2 12 6c7-8 17 4 0 15Z"/>',
+  eye:'<path d="M2 12Q12-4 22 12 12 28 2 12Z"/><circle cx="12" cy="12" r="3"/>',
+  help:'<circle cx="12" cy="12" r="9"/><path d="M9 9a3 3 0 1 1 4 3q-1 0-1 2m0 3v.1"/>',
+  edit:'<path d="M4 20l1-5L17 3a3 3 0 0 1 4 4L9 19Zm11-15 4 4"/>',
+  save:'<path d="M5 5h14v15H5zM9 5v6h6V5M9 20v-5h6v5"/>',
+
   home:'<path d="M12 2C4-1 1 9 8 12c-9 4-2 14 4 7 5 7 15 0 7-7 7-5 0-14-7-7z"/><circle cx="12" cy="12" r="2.5"/>',
   square:'<rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/>',
   invites:'<rect x="2" y="5" width="20" height="15" rx="4"/><path d="m3 7 9 7 9-7"/>',
@@ -31,6 +38,7 @@ function icon(key,size=19) {
   return `<svg aria-hidden="true" width="${size}" height="${size}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round">${paths[key]}</svg>`;
 }
 function avatar(id,size=36) {
+  if(id===0&&state.me.photo)return `<img class="avatar" src="${state.me.photo}" width="${size}" height="${size}" alt="">`;
   const n = Math.abs(id)%8;
   const [bg,face,hair] = [
     ['#ede1ff','#fff5e7','#9e79d9'],['#ffebbd','#ffda97','#de9653'],

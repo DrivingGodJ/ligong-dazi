@@ -18,7 +18,6 @@
       <feDropShadow dx="0" dy="5" stdDeviation="6" flood-color="#5B2AAF" flood-opacity=".18"/>
     </filter>
   </defs>
-  <style>@media(prefers-color-scheme:dark){.logo-tile{fill:#30223f;stroke:#61457b;stroke-width:1.5}}</style>
   <rect class="logo-tile" x="5" y="5" width="118" height="118" rx="34" fill="#FCFAFF"/>
   <g filter="url(#shadow)">
     <path d="M66 63C48 66 28 56 24 39c-4-17 9-29 25-28 18 1 31 20 27 39-2 8-5 11-10 13Z" fill="url(#petalA)"/>
